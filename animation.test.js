@@ -9,7 +9,7 @@ test('rutina, pausas de estiramiento, interacción y pausa', () => {
   const element = () => ({ style: {}, handlers: {}, attrs: {}, addEventListener(name, handler) { this.handlers[name] = handler; }, setAttribute(name, value) { this.attrs[name] = value; } });
   const sprite = element(), area = element(), pause = element(), exit = element();
   const windowHandle = { outerSize: async () => ({ width: 96, height: 96 }), setPosition: async () => {}, close: () => {} };
-  const source = readFileSync(new URL('./main.js', import.meta.url), 'utf8').replace(/^import .*;\n/gm, '');
+  const source = readFileSync(new URL('./main.js', import.meta.url), 'utf8').replace(/^import .*;\r?\n/gm, '');
   runInNewContext(source, {
     getCurrentWindow: () => windowHandle, currentMonitor: async () => null,
     PhysicalPosition: class {}, advance: () => {},

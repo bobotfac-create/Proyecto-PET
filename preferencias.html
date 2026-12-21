@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Configuraciones de la mascota</title>
+  <link rel="stylesheet" href="/preferencias.css">
+</head>
+<body>
+  <main>
+    <h1>Configuraciones</h1>
+    <p>Personaliza cómo te acompaña tu mascota.</p>
+    <form id="ajustes">
+      <label for="escala">Tamaño</label>
+      <select id="escala" name="escala"><option value="1">1×</option><option value="2">2×</option><option value="3">3×</option></select>
+      <label for="actividad">Actividad</label>
+      <select id="actividad" name="actividad"><option value="tranquilo">Tranquilo</option><option value="normal">Normal</option><option value="jugueton">Juguetón</option></select>
+      <label for="altura">Altura sobre el borde inferior (px)</label>
+      <input id="altura" name="altura" type="number" min="0" max="500" step="1" required>
+      <label><input name="parca" type="checkbox"> Usar parca azul</label>
+      <button type="submit">Guardar cambios</button>
+      <p id="mensaje" role="status" aria-live="polite"></p>
+    </form>
+  </main>
+  <script type="module" src="/preferencias.js"></script>
+</body>
+</html>

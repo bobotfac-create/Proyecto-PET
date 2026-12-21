@@ -1,12 +1,13 @@
 {
   "name": "mascota-escritorio",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "scripts": {
     "dev": "tauri dev",
     "build": "tauri build",
-    "test": "node --test"
+    "test": "node --test",
+    "pipeline:prueba": "python3 -B -m unittest discover -s pipeline -p 'test_*.py'"
   },
   "dependencies": {
     "@tauri-apps/api": "^2.0.0"

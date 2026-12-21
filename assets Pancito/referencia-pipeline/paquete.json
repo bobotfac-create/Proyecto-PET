@@ -1,0 +1,67 @@
+{
+  "descripcion": "Perro actual: caminar, acostarse en Superman y mover la cola",
+  "animaciones": {
+    "caminar": {
+      "archivo": "caminar.png",
+      "ancho": 64,
+      "alto": 64,
+      "cuadros": 12,
+      "duraciones_ms": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "suelo_y": 58,
+      "bucle": true
+    },
+    "superman": {
+      "archivo": "superman.png",
+      "ancho": 96,
+      "alto": 64,
+      "cuadros": 8,
+      "duraciones_ms": [
+        100,
+        100,
+        100,
+        110,
+        120,
+        130,
+        150,
+        150
+      ],
+      "suelo_y": 58,
+      "bucle": false
+    },
+    "cola": {
+      "archivo": "cola.png",
+      "ancho": 96,
+      "alto": 64,
+      "cuadros": 12,
+      "duraciones_ms": [
+        110,
+        110,
+        110,
+        110,
+        110,
+        110,
+        110,
+        110,
+        110,
+        110,
+        110,
+        110
+      ],
+      "suelo_y": 58,
+      "bucle": true
+    }
+  }
+}
